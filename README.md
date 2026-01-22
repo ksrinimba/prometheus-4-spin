@@ -6,3 +6,5 @@ prom-server-cm.yaml: This contains configuration for Spinnaker-JOB to scape the 
 alertmanager-cm.yaml: This contains the alert-configuration for email and slack alerts
 
 spin-alerts.list : This is ONLY the contents that go into prom-server-cm.yaml for alerts. As the list is long, its better to maintain this file so that YAML errors can be checked separately. Its a shame that YAML does not allow "include" :-) 
+
+**Testing**
